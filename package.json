@@ -1,0 +1,14 @@
+{
+  "name": "knowledge-search-handler",
+  "version": "1.0.0",
+  "description": "Lambda para búsqueda en base de conocimientos y síntesis con GPT-4.1 — Telcel Agente Virtual",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node --env-file=.env server.mjs",
+    "start:watch": "node --env-file=.env --watch server.mjs"
+  },
+  "devDependencies": {
+    "express": "^4.19.2"
+  }
+}
